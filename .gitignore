@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/bdd100k/
+*.pth
+*.pt
+runs/
+.vscode/
+.pytest_cache/
+*.log
+outputs/
